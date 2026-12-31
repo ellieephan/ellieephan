@@ -42,3 +42,25 @@ I designed the Tableau dashboard for the **Neighborhood Safety Group**. This int
 I worked on KNIME data preparation and interactive dashboard design for the **Neighborhood Safety Group**. This map compares **103,188 crash reports across 50 neighborhoods** from 2015 to 2020. Select an area to explore collision types, time of day and road conditions.
 
 [Explore the map](https://ellieephan.github.io/Cincinnati-Crash-Atlas/) · [Read the case study](https://ellieephan.github.io/Cincinnati-Crash-Atlas/report.html) · `KNIME` · `Tableau`
+
+## Excel dashboards
+
+### [European travel spending](https://github.com/ellieephan/Europe-Travel-Spending)
+
+Shopping accounted for 35.1% of spending across 20,000 sample transactions. In our Group 3 travel planner, I worked on data preparation, Excel formulas, charts and dashboard design.
+
+[Explore spending](https://ellieephan.github.io/Europe-Travel-Spending/) · [Download Excel](https://github.com/ellieephan/Europe-Travel-Spending/blob/main/Dashboard.xlsx?raw=true)
+
+### [Concert performance atlas](https://github.com/ellieephan/Concert-Performance-Atlas)
+
+I used PivotTables to explore 878 performances and 11,814 songs. The interactive map shows where the concert log is concentrated across 11 states.
+
+[Explore the concert map](https://ellieephan.github.io/Concert-Performance-Atlas/) · [Download Excel](https://github.com/ellieephan/Concert-Performance-Atlas/blob/main/Dashboard.xlsx?raw=true)
+
+### [Emergency department visits](https://github.com/ellieephan/Healthcare-ED-Utilization)
+
+I compared 336 visits across 243 patients. Adults aged 25–64 recorded the most visits, while patients under 25 had the highest average per person. Only aggregate figures are shared.
+
+[Explore ED visits](https://ellieephan.github.io/Healthcare-ED-Utilization/) · [Download Excel](https://github.com/ellieephan/Healthcare-ED-Utilization/blob/main/Dashboard.xlsx?raw=true)
+
+Each workbook uses XLOOKUP and SUMIFS. The repositories include optional Power Query and VBA source for building PivotTables, refreshing summaries and exporting PDF reports.
