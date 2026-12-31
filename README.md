@@ -19,11 +19,11 @@ At Le Hoang Design & Construction, I redesigned the reporting process and used E
 
 ## Selected work
 
-### [When should Regork test a promotion?](https://github.com/ellieephan/Regork-Alcohol-Sales-Analysis)
+### [Should Regork use one weekend promotion schedule?](https://github.com/ellieephan/Regork-Alcohol-Sales-Analysis)
 
-Our team analyzed **$147,901.89 in alcohol sales** and found that **58.1%** came from Friday through Sunday. The dashboard shows how demand varies by hour and day, with the highest sales on Saturdays from 9 to 10 PM.
+I compared a fixed two-hour promotion window with a separate schedule for each weekend day. **9–11 PM** covered **99.4%** of the historical sales captured by the flexible schedule. I built an interactive dashboard to test how the answer changes with longer windows.
 
-`Python` · `pandas` · `Plotly` · [Interactive dashboard](https://ellieephan.github.io/Regork-Alcohol-Sales-Analysis/)
+`Python` · `Scenario analysis` · `JavaScript` · [Interactive dashboard](https://ellieephan.github.io/Regork-Alcohol-Sales-Analysis/)
 
 ### How do universities describe generative AI?
 
