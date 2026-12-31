@@ -8,6 +8,35 @@ I graduated from the **University of Cincinnati** as a University Honors Scholar
 
 [LinkedIn](https://www.linkedin.com/in/yen-phan-/)　·　[Handshake](https://app.joinhandshake.com/profiles/yen-tn-phan)　·　[Email me](mailto:yen.tn.phan@gmail.com)
 
+**[Explore seven interactive dashboards →](https://ellieephan.github.io/Retail-Margin-Lab/studio.html)** · Try a discount, select a Cincinnati neighborhood or compare travel spending.
+
+<details>
+<summary>Which categories lost money at 30% off?</summary>
+
+In the simulated retail orders, lighting lost **$8.39** per order and ceramics lost **$5.95**. Textiles retained **$7.16** and stationery retained **$2.69** before marketing and overhead.
+
+[Try a different discount](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Retail)
+
+</details>
+
+<details>
+<summary>What changes when the outreach list grows from 100 to 300?</summary>
+
+The mean predicted churn score falls from **26.66%** to **21.13%**. The full pool averages **10.06%**. Actual outcomes are unknown.
+
+[Compare outreach groups](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Telecom)
+
+</details>
+
+<details>
+<summary>How do Westwood and Downtown differ?</summary>
+
+Rear-end collisions led in Westwood with **2,273 reports**. Downtown had **1,921 angle collisions**, its most reported type. These counts do not adjust for traffic volume.
+
+[Explore 50 neighborhoods](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Cincinnati)
+
+</details>
+
 ## Highlights
 
 <p>
