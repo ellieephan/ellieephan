@@ -25,29 +25,3 @@ Should a grocery chain run the same promotion hours every weekend day? I compare
 
 [Explore the interactive dashboard](https://ellieephan.github.io/Regork-Weekend-Promotions/) · [Read the analysis](https://ellieephan.github.io/Regork-Weekend-Promotions/report.html) · `Python`
 
-### How do universities describe generative AI?
-
-I’m collaborating with PhD students on a global study of university AI policies. I shortlisted **231 universities** for review and analyzed the tone of **129 sentences** from the National University of Singapore’s policy.
-
-`Python` · `R` · `Natural language processing`
-
-### Which customers are at risk of leaving?
-
-I built predictive models using **6,000+ customer records** to help identify customers at risk of leaving and guide retention efforts.
-
-`Machine learning` · `Customer analytics`
-
-### Which students should advisors contact next?
-
-At Unimates, I analyzed **1,000+ student records** across five programs. My dashboards helped advisors prioritize follow-ups and contributed to a **15% increase in enrollment conversion**.
-
-`Power BI` · `Dashboard design`
-
-## Tools I use
-
-**Analysis and modeling**　SQL · Python · R · Excel  
-**Reporting and visualization**　Power BI · Tableau
-
-## Beyond the dashboard
-
-As a Vietnam delegate at the 2025 World Bank Group Youth Summit, I used R to explore barriers to youth employment across **20,000+ records** from five national datasets. At Cincinnati, I also served as a University Honors Program Ambassador.
