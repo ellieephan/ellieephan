@@ -30,3 +30,9 @@ Should a grocery chain run the same promotion hours every weekend day? I compare
 Who should a retention team contact first? I compared three classifiers on **6,000 labeled accounts** and used a tuned random forest to rank **1,000 customers**. All 100 highest scores belonged to customers on monthly contracts. The dashboard shows how the shortlist changes as outreach capacity grows.
 
 [Explore the outreach planner](https://ellieephan.github.io/Regork-Telecom-Churn/) · [Read the business report](https://ellieephan.github.io/Regork-Telecom-Churn/report.html) · `Python` · `scikit-learn`
+
+### [Challenger | O-ring damage across shuttle missions](https://github.com/ellieephan/Challenger-O-Ring-Analysis)
+
+I designed the Tableau dashboard for the **Neighborhood Safety Group**. This interactive version shows how rankings change across **10 missions** when readers switch from total damage scores to averages per record. A separate view summarizes **113 hearing excerpts** coded by the team.
+
+[Compare the missions](https://ellieephan.github.io/Challenger-O-Ring-Analysis/) · [Read the case study](https://ellieephan.github.io/Challenger-O-Ring-Analysis/report.html) · `Tableau` · `Excel`
