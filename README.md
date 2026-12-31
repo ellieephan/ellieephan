@@ -19,6 +19,12 @@ At Le Hoang Design & Construction, I redesigned the reporting process and used E
 
 ## Selected work
 
+### [Regork | Weekend promotion timing](https://github.com/ellieephan/Regork-Weekend-Promotions)
+
+Should a grocery chain run the same promotion hours every weekend day? I compared fixed and flexible schedules using historical alcohol sales. A **9–11 PM** window on Friday, Saturday and Sunday covered **99.4%** of the sales captured by each day’s best two-hour window.
+
+[Explore the interactive dashboard](https://ellieephan.github.io/Regork-Weekend-Promotions/) · [Read the analysis](https://ellieephan.github.io/Regork-Weekend-Promotions/report.html) · `Python`
+
 ### How do universities describe generative AI?
 
 I’m collaborating with PhD students on a global study of university AI policies. I shortlisted **231 universities** for review and analyzed the tone of **129 sentences** from the National University of Singapore’s policy.
