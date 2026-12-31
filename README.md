@@ -36,3 +36,9 @@ Who should a retention team contact first? I compared three classifiers on **6,0
 I designed the Tableau dashboard for the **Neighborhood Safety Group**. This interactive version shows how rankings change across **10 missions** when readers switch from total damage scores to averages per record. A separate view summarizes **113 hearing excerpts** coded by the team.
 
 [Compare the missions](https://ellieephan.github.io/Challenger-O-Ring-Analysis/) · [Read the case study](https://ellieephan.github.io/Challenger-O-Ring-Analysis/report.html) · `Tableau` · `Excel`
+
+### [Cincinnati | Traffic crash atlas](https://github.com/ellieephan/Cincinnati-Crash-Atlas)
+
+I worked on KNIME data preparation and interactive dashboard design for the **Neighborhood Safety Group**. This map compares **103,188 crash reports across 50 neighborhoods** from 2015 to 2020. Select an area to explore collision types, time of day and road conditions.
+
+[Explore the map](https://ellieephan.github.io/Cincinnati-Crash-Atlas/) · [Read the case study](https://ellieephan.github.io/Cincinnati-Crash-Atlas/report.html) · `KNIME` · `Tableau`
