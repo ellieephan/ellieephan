@@ -19,6 +19,12 @@ At Le Hoang Design & Construction, I redesigned the reporting process and used E
 
 ## Selected work
 
+### [Retail Margin Lab | SQL & Power BI](https://github.com/ellieephan/Retail-Margin-Lab)
+
+Which products can absorb a 30% discount? Across **24,000 simulated orders**, lighting lost $8.39 per order at that discount while textiles retained $7.16. The SQL analysis joins orders, products and returns. A two-page Power BI project includes 14 DAX measures, and the web dashboard lets you test alternative discounts.
+
+[Try the pricing simulator](https://ellieephan.github.io/Retail-Margin-Lab/) · [View SQL](https://github.com/ellieephan/Retail-Margin-Lab/blob/main/analysis.sql) · [Download Power BI](https://github.com/ellieephan/Retail-Margin-Lab/blob/main/PowerBI-Project.zip?raw=true)
+
 ### [Regork | Weekend promotion timing](https://github.com/ellieephan/Regork-Weekend-Promotions)
 
 Should a grocery chain run the same promotion hours every weekend day? I compared fixed and flexible schedules using historical alcohol sales. A **9–11 PM** window on Friday, Saturday and Sunday covered **99.4%** of the sales captured by each day’s best two-hour window.
