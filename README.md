@@ -19,12 +19,6 @@ At Le Hoang Design & Construction, I redesigned the reporting process and used E
 
 ## Selected work
 
-### [Should Regork use one weekend promotion schedule?](https://github.com/ellieephan/Regork-Alcohol-Sales-Analysis)
-
-I compared a fixed two-hour promotion window with a separate schedule for each weekend day. **9–11 PM** covered **99.4%** of the historical sales captured by the flexible schedule. I built an interactive dashboard to test how the answer changes with longer windows.
-
-`Python` · `Scenario analysis` · `JavaScript` · [Interactive dashboard](https://ellieephan.github.io/Regork-Alcohol-Sales-Analysis/)
-
 ### How do universities describe generative AI?
 
 I’m collaborating with PhD students on a global study of university AI policies. I shortlisted **231 universities** for review and analyzed the tone of **129 sentences** from the National University of Singapore’s policy.
