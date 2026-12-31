@@ -19,6 +19,12 @@ At Le Hoang Design & Construction, I redesigned the reporting process and used E
 
 ## Selected work
 
+### [When should Regork test a promotion?](https://github.com/ellieephan/Regork-Alcohol-Sales-Analysis)
+
+Our team analyzed **$147,901.89 in alcohol sales** and found that **58.1%** came from Friday through Sunday. The dashboard shows how demand varies by hour and day, with the highest sales on Saturdays from 9 to 10 PM.
+
+`Python` · `pandas` · `Plotly` · [Interactive dashboard](https://ellieephan.github.io/Regork-Alcohol-Sales-Analysis/)
+
 ### How do universities describe generative AI?
 
 I’m collaborating with PhD students on a global study of university AI policies. I shortlisted **231 universities** for review and analyzed the tone of **129 sentences** from the National University of Singapore’s policy.
