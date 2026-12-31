@@ -25,3 +25,8 @@ Should a grocery chain run the same promotion hours every weekend day? I compare
 
 [Explore the interactive dashboard](https://ellieephan.github.io/Regork-Weekend-Promotions/) · [Read the analysis](https://ellieephan.github.io/Regork-Weekend-Promotions/report.html) · `Python`
 
+### [Regork Telecom | Customer churn prediction](https://github.com/ellieephan/Regork-Telecom-Churn)
+
+Who should a retention team contact first? I compared three classifiers on **6,000 labeled accounts** and used a tuned random forest to rank **1,000 customers**. All 100 highest scores belonged to customers on monthly contracts. The dashboard shows how the shortlist changes as outreach capacity grows.
+
+[Explore the outreach planner](https://ellieephan.github.io/Regork-Telecom-Churn/) · [Read the business report](https://ellieephan.github.io/Regork-Telecom-Churn/report.html) · `Python` · `scikit-learn`
