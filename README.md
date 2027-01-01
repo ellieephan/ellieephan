@@ -1,52 +1,27 @@
-# Hi, I’m Yen (Ellie) Phan 👋
+<img src="./hello-ellie.svg" width="100%" alt="Hi, I'm Yen! I go by Ellie.">
 
-**Data & Business Analyst** · Westminster, California · Open to relocation
+## 🌷 A little about me
 
-I like questions that start with people. Which students might need a follow-up? Why do customers leave? How are universities guiding students on AI use? These are some of the questions behind my work.
+I recently graduated from the **University of Cincinnati** with a B.S. in Business Analytics and a minor in International Business. I'm proud to have graduated as a **University Honors Scholar**, earned **Dean’s List** recognition, and received a **50% International Outreach Scholarship**.
 
-I graduated from the **University of Cincinnati** as a University Honors Scholar with a B.S. in Business Analytics and a minor in International Business. I’m looking for full-time roles in data analytics and business intelligence.
+I'm passionate about data, business, and technology. I love exploring the stories behind numbers, connecting the dots, and turning insights into meaningful solutions. I'm excited to bring my analytical mindset, creativity, and global perspective to a team where I can contribute, learn, and grow.
 
-[LinkedIn](https://www.linkedin.com/in/yen-phan-/)　·　[Handshake](https://app.joinhandshake.com/profiles/yen-tn-phan)　·　[Email me](mailto:yen.tn.phan@gmail.com)
+## ✧ What I bring to the table
 
-### Interactive dashboards
+<table><tr><td width="50%" valign="top"><img src="./strength-0.svg" width="100%" alt="Analytical thinking: Finding patterns and solving problems."><br><a href="https://ellieephan.github.io/Regork-Telecom-Churn/">Regork Telecom Churn ↗</a><br><a href="https://ellieephan.github.io/Challenger-O-Ring-Analysis/">Challenger O Ring Analysis ↗</a></td><td width="50%" valign="top"><img src="./strength-1.svg" width="100%" alt="Data storytelling: Making numbers meaningful."><br><a href="https://ellieephan.github.io/Cincinnati-Crash-Atlas/">Cincinnati Crash Atlas ↗</a><br><a href="https://ellieephan.github.io/Concert-Performance-Atlas/">Concert Performance Atlas ↗</a></td></tr><tr><td width="50%" valign="top"><img src="./strength-2.svg" width="100%" alt="Business mindset: Connecting insights to decisions."><br><a href="https://ellieephan.github.io/Retail-Margin-Lab/">Retail Margin Lab ↗</a><br><a href="https://ellieephan.github.io/Europe-Travel-Spending/">Europe Travel Spending ↗</a></td><td width="50%" valign="top"><img src="./strength-3.svg" width="100%" alt="Growth mindset: Always curious, always learning."><br><a href="https://ellieephan.github.io/Healthcare-ED-Utilization/">Healthcare ED Utilization ↗</a></td></tr></table>
 
-[Retail margins](https://ellieephan.github.io/Retail-Margin-Lab/) · [Telecom churn](https://ellieephan.github.io/Regork-Telecom-Churn/) · [Challenger](https://ellieephan.github.io/Challenger-O-Ring-Analysis/) · [Cincinnati crashes](https://ellieephan.github.io/Cincinnati-Crash-Atlas/) · [Europe travel](https://ellieephan.github.io/Europe-Travel-Spending/) · [Concerts](https://ellieephan.github.io/Concert-Performance-Atlas/) · [Emergency care](https://ellieephan.github.io/Healthcare-ED-Utilization/)
+## My little analytics toolbox
 
-<details>
-<summary>Which categories lost money at 30% off?</summary>
+![SQL](https://img.shields.io/badge/SQL-F9E6ED?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-E6DFF7?style=for-the-badge) ![R](https://img.shields.io/badge/R-DCEEE3?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-FFF0C5?style=for-the-badge) ![Tableau](https://img.shields.io/badge/Tableau-DCEAF8?style=for-the-badge) ![Excel](https://img.shields.io/badge/Excel-F9E6ED?style=for-the-badge) ![KNIME](https://img.shields.io/badge/KNIME-E6DFF7?style=for-the-badge)
 
-In the simulated retail orders, lighting lost **$8.39** per order and ceramics lost **$5.95**. Textiles retained **$7.16** and stationery retained **$2.69** before marketing and overhead.
+## ✧ Projects I've loved working on
 
-[Try a different discount](https://ellieephan.github.io/Retail-Margin-Lab/)
+<table><tr><td width="50%" valign="top"><a href="https://ellieephan.github.io/Retail-Margin-Lab/"><img src="./retail.svg" width="100%" alt="Retail Margin Lab"></a><br><b>Retail Margin Lab</b> · SQL · Power BI<br><a href="https://ellieephan.github.io/Retail-Margin-Lab/">Live Dashboard ↗</a> · <a href="https://github.com/ellieephan/Retail-Margin-Lab">View Repository</a></td><td width="50%" valign="top"><a href="https://ellieephan.github.io/Regork-Telecom-Churn/"><img src="./telecom.svg" width="100%" alt="Customer Churn"></a><br><b>Customer Churn</b> · Python · Machine Learning<br><a href="https://ellieephan.github.io/Regork-Telecom-Churn/">Live Dashboard ↗</a> · <a href="https://github.com/ellieephan/Regork-Telecom-Churn">View Repository</a></td></tr><tr><td width="50%" valign="top"><a href="https://ellieephan.github.io/Cincinnati-Crash-Atlas/"><img src="./city.svg" width="100%" alt="Cincinnati Crash Atlas"></a><br><b>Cincinnati Crash Atlas</b> · Tableau · KNIME<br><a href="https://ellieephan.github.io/Cincinnati-Crash-Atlas/">Live Dashboard ↗</a> · <a href="https://github.com/ellieephan/Cincinnati-Crash-Atlas">View Repository</a></td><td width="50%" valign="top"><a href="https://ellieephan.github.io/Europe-Travel-Spending/"><img src="./travel.svg" width="100%" alt="European Travel"></a><br><b>European Travel</b> · Excel · Visualization<br><a href="https://ellieephan.github.io/Europe-Travel-Spending/">Live Dashboard ↗</a> · <a href="https://github.com/ellieephan/Europe-Travel-Spending">View Repository</a></td></tr></table>
 
-</details>
-
-<details>
-<summary>What changes when the outreach list grows from 100 to 300?</summary>
-
-The mean predicted churn score falls from **26.66%** to **21.13%**. The full pool averages **10.06%**. Actual outcomes are unknown.
-
-[Compare outreach groups](https://ellieephan.github.io/Regork-Telecom-Churn/)
-
-</details>
+[Explore all my projects ↗](https://github.com/ellieephan?tab=repositories)
 
 <details>
-<summary>How do Westwood and Downtown differ?</summary>
-
-Rear-end collisions led in Westwood with **2,273 reports**. Downtown had **1,921 angle collisions**, its most reported type. These counts do not adjust for traffic volume.
-
-[Explore 50 neighborhoods](https://ellieephan.github.io/Cincinnati-Crash-Atlas/)
-
-</details>
-
-## Highlights
-
-<p>
-  <img alt="Reporting turnaround time reduced by 25%" src="https://img.shields.io/badge/Reporting_time-25%25_shorter-ACDEFF?style=for-the-badge&labelColor=092445">
-  <img alt="Client acquisition increased by 15%" src="https://img.shields.io/badge/Client_acquisition-15%25_growth-ACDEFF?style=for-the-badge&labelColor=092445">
-</p>
-
-At Le Hoang Design & Construction, I redesigned the reporting process and used Excel and Power BI to identify fast-growing customer segments. That analysis helped the team attract more clients.
+<summary>More projects, case studies & resources</summary>
 
 ## Selected work
 
@@ -101,3 +76,14 @@ I compared 336 visits across 243 patients. Adults aged 25–64 recorded the most
 [Explore ED visits](https://ellieephan.github.io/Healthcare-ED-Utilization/) · [Download Excel](https://github.com/ellieephan/Healthcare-ED-Utilization/blob/main/Dashboard.xlsx?raw=true)
 
 Each workbook uses XLOOKUP and SUMIFS. The repositories include optional Power Query and VBA source for building PivotTables, refreshing summaries and exporting PDF reports.
+
+
+</details>
+
+## Let's connect! 💌
+
+Always happy to meet new people and exchange ideas.
+
+[LinkedIn](https://www.linkedin.com/in/yen-phan-/) · [Email](mailto:yen.tn.phan@gmail.com) · [Handshake](https://app.joinhandshake.com/profiles/yen-tn-phan)
+
+*Made with curiosity, creativity & a little bit of coffee. ♡*
